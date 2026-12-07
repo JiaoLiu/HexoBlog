@@ -1,0 +1,42 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.0.2",
+  "base_commit_sha": "2345489ec1a6fc9432e119545bd52e56beac2661",
+  "prompts": {
+    "aa1428d3404b0ffb": {
+      "agent_id": {
+        "tool": "trae",
+        "id": "699fb84fcca66e98264083bf",
+        "model": "unknown"
+      },
+      "human_author": "liujiao <liujiao@cmhi.chinamobile.com>",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 13,
+      "overriden_lines": 0
+    }
+  },
+  "commit_stats": {
+    "git_diff_added_lines": 63,
+    "git_diff_deleted_lines": 0,
+    "ai_additions": 0,
+    "ai_accepted": 0,
+    "BYMC": 63,
+    "mixed_additions": 0,
+    "BYAC": 0,
+    "BYRC": 0,
+    "per_file": {
+      "source/_posts/秋日文艺小记🎨.md": {
+        "BYMC": [
+          "1-63"
+        ],
+        "BYAC": [],
+        "BYRC": []
+      }
+    }
+  },
+  "commit_timestamp": 1796637069,
+  "requirement_id": ""
+}
